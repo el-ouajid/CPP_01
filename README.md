@@ -1,5 +1,7 @@
 # C++ Module 01 · Object lifetime and references
 
+[C++ coursework index](https://github.com/el-ouajid/42-cursus#c98-coursework) · [Previous module (CPP_00)](https://github.com/el-ouajid/CPP_00) · [Next module (CPP_02)](https://github.com/el-ouajid/CPP_02)
+
 Object lifetimes, pointers, references, and streams. Coursework from the 42 Network, built with the C++98 standard.
 
 | Exercise | Focus | Executable |
